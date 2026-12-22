@@ -1,0 +1,6 @@
+# v3 (recorder nonce r absorbed in every Poseidon permutation; replaces the constant-0 lane). Constraint breakdown, k=8 (folding/examples/step_breakdown on MC1 mc_4min_e021c8 four-zone policy; fold/examples/session_groth16 STEP_BREAKDOWN=1 on FW1 fw_63min_52bdbc N=256; fold/ unchanged from v2)
+# bellpepper fold step (8 samples, primary, excl. Nova augmentation): total 20762 = bind 2164 + geo 4814 + arc 13784
+# Nova augmentation (primary) per step = 32138 - 20762 = 11376 ; secondary circuit 10349/step (not shown)
+# arkworks Groth16, N=256 (32 blocks): total 630054 = bind 52933 + geo 150624 + arc 426497
+BREAKDOWN,fold_step,8,20762,2164,4814,13784
+BREAKDOWN,groth16,256,630054,52933,150624,426497

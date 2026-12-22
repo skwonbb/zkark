@@ -1,0 +1,16 @@
+k 8 | step without zones: 17450 constraints (sat true)
+-- one zone, N vertices --
+N  2 | step 18017 | zone cost 567 | per extra vertex - | sat true
+N  3 | step 18075 | zone cost 625 | per extra vertex 58 | sat true
+N  4 | step 18133 | zone cost 683 | per extra vertex 58 | sat true
+N  5 | step 18191 | zone cost 741 | per extra vertex 58 | sat true
+N  6 | step 18249 | zone cost 799 | per extra vertex 58 | sat true
+N  8 | step 18365 | zone cost 915 | per extra vertex 58 | sat true
+N 12 | step 18597 | zone cost 1147 | per extra vertex 58 | sat true
+N 16 | step 18829 | zone cost 1379 | per extra vertex 58 | sat true
+-- M zones, 4 vertices each --
+M  1 | step 18133 | zones cost 683 | per zone 683 | sat true
+M  2 | step 18816 | zones cost 1366 | per zone 683 | sat true
+M  4 | step 20182 | zones cost 2732 | per zone 683 | sat true
+M  8 | step 22914 | zones cost 5464 | per zone 683 | sat true
+M 16 | step 28378 | zones cost 10928 | per zone 683 | sat true

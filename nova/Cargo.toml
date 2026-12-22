@@ -1,0 +1,12 @@
+[package]
+name = "zkarc_nova"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nova-snark = { version = "0.73", features = ["test-utils"] }
+ff = "0.13"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+bincode = "1"
+peak_alloc = "0.2"
