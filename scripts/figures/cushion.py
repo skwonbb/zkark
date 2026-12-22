@@ -38,10 +38,6 @@ for ax, (title, phi) in zip(axes, cases):
     ax.plot(X, gt, "-", color="0.4", lw=2.2, zorder=4)
     ax.plot([X[0], X[-1]], [0, 0], "o", color="#c00000", ms=9, mec="#8a0000", mew=0.9, zorder=6)
     ax.text(0, 0.02, f"chord = {chord:.2f}", ha="center", va="bottom", fontsize=INLINE, color="#1a6b1a", fontweight="700")
-    ax.annotate("", (0, -(sig + TAU)), (0, yA), arrowprops=dict(arrowstyle="<->", color="#333", lw=1.6), zorder=7)
-    ax.text(0.02, -(sig + TAU / 2), r"$\tau\leq m$", fontsize=INLINE - 1, color="#222", fontweight="700",
-            va="center", ha="left", zorder=7,
-            bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.75))
     xE = xw + 0.03; xLab = xw + 0.1
     def rlab(y0, y1, txt, c, ytext=None):
         ym = (y0 + y1) / 2
@@ -51,7 +47,7 @@ for ax, (title, phi) in zip(axes, cases):
     rlab(0, yA, f"σ = {sig:.2f}", "#1560a8")
     rlab(yA, yT, f"m = {M:.2f}  (tube)", "#1a6bb0")
     rlab(yT, yZ, f"S − σ = {dsag:.2f}", "#7c3aed", ytext=(yZ - 0.09 if dsag < 0.03 else None))
-    xC = xw + 0.58
+    xC = xw + 0.80
     ax.annotate("", (xC, 0), (xC, yZ), arrowprops=dict(arrowstyle="<->", color="#c92a2a", lw=2), zorder=6, clip_on=False)
     ax.text(xC + 0.03, yZ / 2, f"clearance\nS+m = {S + M:.2f}", fontsize=INLINE - 1, color="#c92a2a", fontweight="700", va="center", clip_on=False)
     xL = -xw - 0.07
@@ -61,7 +57,7 @@ for ax, (title, phi) in zip(axes, cases):
         ax.plot([xL - 0.022, xL + 0.022], [yt, yt], "-", color="#333", lw=1.2, zorder=6, clip_on=False)
     ax.text(xL - 0.055, yZ / 2, f"S = {S:.2f}", rotation=90, va="center", ha="center", fontsize=INLINE, fontweight="700", color="#333", clip_on=False)
     ax.set_aspect("equal")
-    ax.set_xlim(-xw - 0.42, xw + 1.12); ax.set_ylim(yZ - 0.05, 0.1)
+    ax.set_xlim(-xw - 0.42, xw + 1.34); ax.set_ylim(yZ - 0.05, 0.1)
     ax.set_xticks([]); ax.set_yticks([]); ax.set_title(title, fontsize=PTITLE, fontweight="bold")
 
 h = [ml.Line2D([], [], color="#2d9bff", lw=2.6, label="arc"),
